@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skin Care Clinic</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <style>
+    html,
+    body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    body {
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .top-bar {
+      background-color: #000;
+      color: #fff;
+      font-size: 13px;
+      display: flex;
+      width: 100%;
+      height: 50px;
+
+      justify-content: center;
+      align-items: center;
+    }
+
+    .top-bar p {
+      margin: 0;
+    }
+
+    .navbar {
+      padding: 10px 0;
+    }
+
+    .nav-link {
+      font-size: 15px;
+      color: #333 !important;
+      margin: 0 8px;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #c89b7b !important;
+    }
+
+    .active {
+      color: #c89b7b !important;
+    }
+
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 14px;
+      width: 220px;
+    }
+
+    .search-box:focus {
+      outline: none;
+      border-color: #c89b7b;
+    }
+
+    .nav-right i {
+      font-size: 18px;
+      cursor: pointer;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .nav-right i:hover {
+      color: #c89b7b;
+    }
+
+    @media (max-width: 991px) {
+      .nav-right {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 10px;
+      }
+
+      .search-box {
+        width: 100%;
+      }
+
+      .navbar-nav {
+        text-align: center;
+      }
+    }
+
+    .footer {
+      background-color: #111;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .footer a:hover {
+      color: #c89b7b;
+    }
+
+    .footer-title {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .footer-links li {
+      margin-bottom: 8px;
+    }
+
+    .social-icons a {
+      display: inline-block;
+      color: #fff;
+      font-size: 18px;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #c89b7b;
+    }
+
+    @media (max-width: 767px) {
+      .footer .col-lg-3,
+      .footer .col-lg-4,
+      .footer .col-lg-2 {
+        text-align: center;
+      }
+
+      .social-icons a {
+        margin-right: 15px;
+      }
+    }
+
+    .service-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .hero-section {
+      background: url("https://www.kaya.in/media/magearray/news/image/cache/430/Face_Wash_1.jpg")
+        center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+    }
+  </style>
+  <body>
+    <div class="top-bar">
+      <p>Call Us: 1800-209-5292</p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="https://www.kaya.in/media/logo/stores/1/Kaya_SHB_Black_Logo.jpg"
+            alt="Logo"
+            height="40"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="service.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+          </ul>
+
+          <div class="nav-right d-flex align-items-center gap-3">
+            <input
+              type="text"
+              placeholder="What are you looking for?"
+              class="search-box"
+            />
+
+            <a href="cart.html"><i class="bi bi-bag"></i></a>
+            <a href="login.html"><i class="bi bi-person"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section mb-5">
+      <h1 data-aos="fade-up">Our Skin Care Services</h1>
+    </section>
+
+    <section class="services py-5">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-right">
+          <h2>What We Offer</h2>
+          <p>Professional skin care treatments tailored for you.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="card service-card">
+              <img
+                src="https://www.kaya.in/media/wysiwyg/istockphoto-1462798137-612x612.jpeg"
+                class="card-img-top"
+                alt="Facial"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Facial Treatments</h5>
+                <p class="card-text">
+                  Rejuvenate your skin with customized facials for glowing,
+                  healthy skin.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="card service-card">
+              <img
+                src="https://www.kaya.in/media/wysiwyg/1737653074-6939.jpeg"
+                class="card-img-top"
+                alt="Skin Therapy"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Skin Therapy</h5>
+                <p class="card-text">
+                  Advanced treatments for acne, pigmentation, and anti-aging
+                  concerns.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="card service-card">
+              <img
+                src="https://www.kaya.in/media/wysiwyg/ezgif.com-webp-to-jpg-converter_1.jpg"
+                class="card-img-top"
+                alt="Laser Treatment"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Laser Treatments</h5>
+                <p class="card-text">
+                  Safe and effective laser solutions for hair removal, scars,
+                  and pigmentation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta py-5 text-center bg-light">
+      <div class="container" data-aos="flip-right">
+        <h3>Ready to Transform Your Skin?</h3>
+        <p>Book an appointment with our expert dermatologists today!</p>
+        <a
+          href="#"
+          class="btn btn-lg"
+          style="background-color: #b58666; color: white"
+          >Book Now</a
+        >
+      </div>
+    </section>
+
+    <footer class="footer bg-dark text-white pt-5 pb-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="footer-title">About Us</h5>
+            <p>
+              We are a premium skincare clinic dedicated to healthy and glowing
+              skin. Advanced treatments, personalized care, and trusted experts.
+            </p>
+            <div class="social-icons mt-3">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5 class="footer-title">Quick Links</h5>
+            <ul class="footer-links list-unstyled">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">Offers</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="footer-title">Our Services</h5>
+            <ul class="footer-links list-unstyled">
+              <li><a href="#">Acne Treatment</a></li>
+              <li><a href="#">Hair Fall Control</a></li>
+              <li><a href="#">Skin Brightening</a></li>
+              <li><a href="#">Anti Aging</a></li>
+              <li><a href="#">AI Skin Analysis</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h5 class="footer-title">Contact Us</h5>
+            <p>
+              <i class="bi bi-geo-alt-fill me-2"></i>123 SkinCare Ave, Chennai,
+              India
+            </p>
+            <p><i class="bi bi-telephone-fill me-2"></i>+91 1800-209-5292</p>
+            <p>
+              <i class="bi bi-envelope-fill me-2"></i>info@skincareclinic.com
+            </p>
+          </div>
+        </div>
+
+        <hr class="mt-4" style="border-color: rgba(255, 255, 255, 0.1)" />
+
+        <div class="text-center pt-3">
+          &copy; 2026 SkinCare Clinic. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
